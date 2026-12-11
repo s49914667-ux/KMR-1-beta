@@ -9,7 +9,7 @@
 Городская 2D-игра: гуляйте и бегайте по кварталам, смотрите на живой трафик,
 изучайте город и его перекрёстки.
 
-![Версия](https://img.shields.io/badge/version-v--10122026-blue)
+![Версия](https://img.shields.io/badge/version-v--11122026-blue)
 ![Платформа](https://img.shields.io/badge/platform-Windows-0078D6)
 ![Статус](https://img.shields.io/badge/status-first%20release-orange)
 
