@@ -1,0 +1,13 @@
+# служебные файлы режимов разработки
+sim.txt
+collide.txt
+*.log
+
+# временные файлы Windows
+Thumbs.db
+desktop.ini
+
+# настройки редакторов
+.vs/
+.vscode/
+*.user
