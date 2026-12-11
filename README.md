@@ -13,6 +13,8 @@
 ![Платформа](https://img.shields.io/badge/platform-Windows-0078D6)
 ![Статус](https://img.shields.io/badge/status-first%20release-orange)
 
+[![Скачать](https://img.shields.io/badge/download-KMR--1--Setup--v11122026.exe-brightgreen)](https://github.com/s49914667-ux/KMR-1-beta/releases/latest)
+
 </div>
 
 ---
@@ -75,7 +77,8 @@
 
 ## Установка (рекомендуется)
 
-1. Откройте раздел **Releases** и скачайте `KMR-1-Setup-v11122026.exe`.
+1. Скачайте [`KMR-1-Setup-v11122026.exe`](https://github.com/s49914667-ux/KMR-1-beta/releases/latest)
+   из раздела **Releases**.
 2. Запустите установщик: выберите папку (по умолчанию `%LOCALAPPDATA%\Programs\KMR 1`),
    при желании оставьте ярлыки на рабочем столе и в меню «Пуск».
 3. Нажмите **Установить** — игра распакуется, и (если галочка стоит) сразу запустится.
